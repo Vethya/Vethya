@@ -10,9 +10,9 @@ Software Engineer in Phnom Penh, Cambodia. I build web apps and automation for i
 - **ML:** PyTorch, XGBoost, scikit-learn, OR-Tools
 - **Tools:** Docker, Linux, Git, GitHub Actions
 
+**Contact:** [vethya.com](https://vethya.com) · [LinkedIn](https://www.linkedin.com/in/sopheakvethya-syna-820002252) · synasopheakvethya@gmail.com
+
 **GitHub stats**
 
 <img height="165" src="./profile/stats.svg" alt="Vethya's GitHub stats" />
 <img height="165" src="./profile/top-langs.svg" alt="Vethya's most used languages" />
-
-**Contact:** [vethya.com](https://vethya.com) · [LinkedIn](https://www.linkedin.com/in/sopheakvethya-syna-820002252) · synasopheakvethya@gmail.com
