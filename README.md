@@ -34,8 +34,8 @@ Software Engineer building practical tools, automation, APIs, and AI-powered wor
 ## GitHub Snapshot
 
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vethya&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Vethya's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vethya&layout=compact&theme=tokyonight&hide_border=true" alt="Vethya's most used languages" />
+<img height="165" src="./profile/stats.svg" alt="Vethya's GitHub stats" />
+<img height="165" src="./profile/top-langs.svg" alt="Vethya's most used languages" />
 
 <br />
 <br />
